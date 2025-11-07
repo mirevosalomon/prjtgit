@@ -1,0 +1,83 @@
+/*initialisation du fond du projet */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    --var-bg-color: #7743E9;
+    --var-secondary-color: #6e51cf;
+    --var-text-color: #ffffff;
+    --var-bg-color-dark: #080707;
+    --var-bg-light: #f0f4ff;
+    --var-bg-dark: #d3c9f3;
+}
+body {
+    background-color: var(--var-bg-light);
+    color: var(--var-text-color-dark);
+}
+header {
+    height: 4rem;
+    background-color: white;
+    padding: 0 2rem;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 0 10px rgba(1, 1, 1, 0.1);
+
+    position: sticky;
+    top: 0;
+}
+header:hover{
+    background-color: var(--var-bg-light);
+    transition: 0.3s;
+}
+header nav ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 1rem;
+}
+nav ul li a {
+    text-decoration: none;
+    color: var(--var-bg-color-dark);
+    font-weight: 500;
+    transition: 0.3s;
+}
+nav ul li a:hover{
+    color: var(--var-secondary-color);
+}
+header button {
+    background-color: var(--var-secondary-color);
+    color: var(--var-text-color);
+    border: none;
+    padding: 0.7rem 1rem;
+    border-radius: 0.5rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;    
+}
+header button:hover{
+    background-color: var(--var-text-color);
+    border: 1px solid var(--var-secondary-color);
+    color: var(--var-text-color-dark);
+}
+
+/* la partie main */
+main {
+    padding: 2rem;
+}
+#hero {
+    width:1OO%;
+    height:70vh;
+    border-radius: 5px;
+    padding: 1rem;
+    background: linearGradient(90deg,
+    var(--var-bg-color) 15%,
+    var(--var-));
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
